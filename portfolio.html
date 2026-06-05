@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meghana Reddy | AI/ML Engineer</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <style>
+      :root {
+        --primary: #38bdf8;
+        --dark: #0f172a;
+        --card: #1e293b;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Segoe UI", system-ui, sans-serif;
+        background: var(--dark);
+        color: white;
+        line-height: 1.7;
+      }
+
+      nav {
+        background: rgba(15, 23, 42, 0.95);
+        backdrop-filter: blur(12px);
+        padding: 1rem 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .logo {
+        font-size: 28px;
+        font-weight: 700;
+        background: linear-gradient(90deg, #38bdf8, #a5f3fc);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .btn {
+        background: var(--primary);
+        color: #0f172a;
+        padding: 12px 28px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.4s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(56, 189, 248, 0.3);
+      }
+
+      section {
+        padding: 110px 8%;
+      }
+      .section-title {
+        text-align: center;
+        font-size: 2.8rem;
+        margin-bottom: 3rem;
+        background: linear-gradient(90deg, #38bdf8, #67e8f9);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      /* Hero */
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+      }
+
+      .hero-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        gap: 5rem;
+      }
+
+      .hero img {
+        width: 280px;
+        height: 280px;
+        border-radius: 50%;
+        border: 6px solid var(--primary);
+        box-shadow: 0 0 60px rgba(56, 189, 248, 0.4);
+      }
+
+      /* Skills */
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 1.8rem;
+      }
+
+      .skill-card {
+        background: var(--card);
+        padding: 2rem;
+        border-radius: 16px;
+        text-align: center;
+        transition: all 0.4s ease;
+      }
+
+      .skill-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(56, 189, 248, 0.2);
+      }
+
+      .skill-card i {
+        font-size: 3rem;
+        color: var(--primary);
+        margin-bottom: 1rem;
+      }
+
+      /* Projects */
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+        gap: 2.5rem;
+      }
+
+      .project-card {
+        background: var(--card);
+        border-radius: 20px;
+        overflow: hidden;
+        transition: all 0.4s ease;
+      }
+
+      .project-card:hover {
+        transform: translateY(-15px);
+        box-shadow: 0 30px 60px rgba(56, 189, 248, 0.25);
+      }
+
+      .project-img {
+        height: 240px;
+        overflow: hidden;
+      }
+
+      .project-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+      }
+
+      .project-card:hover .project-img img {
+        transform: scale(1.08);
+      }
+
+      .project-info {
+        padding: 1.8rem;
+      }
+
+      .tech-stack {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 1rem 0;
+      }
+
+      .tech-tag {
+        background: rgba(56, 189, 248, 0.15);
+        color: var(--primary);
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+      }
+
+      .project-buttons {
+        display: flex;
+        gap: 1rem;
+        margin-top: 1.2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav>
+      <div class="logo">Meghana Reddy</div>
+      <ul style="list-style: none; display: flex; gap: 2rem">
+        <li>
+          <a href="#home" style="color: white; text-decoration: none">Home</a>
+        </li>
+        <li>
+          <a href="#about" style="color: white; text-decoration: none">About</a>
+        </li>
+        <li>
+          <a href="#skills" style="color: white; text-decoration: none"
+            >Skills</a
+          >
+        </li>
+        <li>
+          <a href="#projects" style="color: white; text-decoration: none"
+            >Projects</a
+          >
+        </li>
+        <li>
+          <a href="#contact" style="color: white; text-decoration: none"
+            >Contact</a
+          >
+        </li>
+      </ul>
+      <a
+        href="c:\Users\MEGHANA\Downloads\MeghanaCV.pdf"
+        target="_blank"
+        class="btn"
+      >
+        <i class="fas fa-download"></i> Download CV
+      </a>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div data-aos="fade-right">
+          <h1 style="font-size: 3.8rem; line-height: 1.1">
+            Hello, I'm <span style="color: var(--primary)">Meghana Reddy</span>
+          </h1>
+          <p style="font-size: 1.6rem; margin: 1rem 0">
+            Final Year CSE Student | AI & Machine Learning Enthusiast
+          </p>
+          <p style="font-size: 1.3rem; color: #cbd5e1; max-width: 600px">
+            Passionate about building intelligent systems with Generative AI,
+            Deep Learning, and Cloud Technologies.
+          </p>
+          <div style="margin-top: 2rem">
+            <a href="#projects" class="btn">View My Projects</a>
+          </div>
+        </div>
+        <div data-aos="fade-left">
+          <img src="c:\Users\MEGHANA\Downloads\megh.jpg" alt="Meghana Reddy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2 class="section-title" data-aos="fade-up">About Me</h2>
+      <div
+        style="
+          max-width: 900px;
+          margin: 0 auto;
+          text-align: center;
+          font-size: 1.2rem;
+          color: #cbd5e1;
+        "
+        data-aos="fade-up"
+      >
+        <p>
+          I am a currently Graduate Computer Science Engineering student with
+          deep interest in Artificial Intelligence, Machine Learning, Deep
+          Learning, Generative AI, and Cloud Computing. I have hands-on
+          experience building real-world AI applications and full-stack
+          solutions.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" style="background: #0a1424">
+      <h2 class="section-title" data-aos="fade-up">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fab fa-python"></i>
+          <h3>Python</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fab fa-java"></i>
+          <h3>Java</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fas fa-database"></i>
+          <h3>SQL & Databases</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fab fa-html5"></i>
+          <h3>HTML5</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fab fa-css3-alt"></i>
+          <h3>CSS3</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fab fa-js"></i>
+          <h3>JavaScript</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fab fa-react"></i>
+          <h3>React.js</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fab fa-node-js"></i>
+          <h3>Node.js</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fab fa-aws"></i>
+          <h3>AWS Cloud</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fas fa-cloud"></i>
+          <h3>Oracle Cloud</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fas fa-brain"></i>
+          <h3>Machine Learning</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fas fa-robot"></i>
+          <h3>Deep Learning</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fas fa-microchip"></i>
+          <h3>Generative AI</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fab fa-github"></i>
+          <h3>Git & GitHub</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fas fa-chart-line"></i>
+          <h3>Data Analysis</h3>
+        </div>
+        <div class="skill-card" data-aos="fade-up">
+          <i class="fas fa-eye"></i>
+          <h3>Computer Vision</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2 class="section-title" data-aos="fade-up">Featured Projects</h2>
+      <div class="projects-grid">
+        <!-- Calorie Detection -->
+        <div class="project-card" data-aos="fade-up">
+          <div class="project-img">
+            <img
+              src="c:\Users\MEGHANA\Downloads\caloriepic1.jpg"
+              alt="Calorie Detection System"
+            />
+          </div>
+          <div class="project-info">
+            <h3>Food Calorie Detection System</h3>
+            <p>
+              Deep Learning-based computer vision application that identifies
+              food items from images and accurately predicts their calorie
+              content using EfficientNet architecture.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">TensorFlow</span>
+              <span class="tech-tag">EfficientNet</span>
+              <span class="tech-tag">OpenCV</span>
+            </div>
+            <div class="project-buttons">
+              <a
+                href="https://github.com/Vankalameghana"
+                target="_blank"
+                class="btn"
+              >
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a
+                href="#"
+                class="btn"
+                style="
+                  background: transparent;
+                  border: 2px solid var(--primary);
+                  color: var(--primary);
+                "
+                >Live Demo</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Cancer Detection -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="project-img">
+            <img
+              src="c:\Users\MEGHANA\Downloads\kidney.jpg"
+              alt="Cancer Detection using YOLOv8"
+            />
+          </div>
+          <div class="project-info">
+            <h3>Cancer Detection using YOLOv8</h3>
+            <p>
+              Advanced medical image analysis system for early cancer detection
+              using state-of-the-art YOLOv8 object detection model with high
+              precision and real-time performance.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">YOLOv8</span>
+              <span class="tech-tag">PyTorch</span>
+              <span class="tech-tag">Computer Vision</span>
+            </div>
+            <div class="project-buttons">
+              <a
+                href="https://github.com/Vankalameghana"
+                target="_blank"
+                class="btn"
+              >
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a
+                href="#"
+                class="btn"
+                style="
+                  background: transparent;
+                  border: 2px solid var(--primary);
+                  color: var(--primary);
+                "
+                >Live Demo</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" style="background: #0a1424">
+      <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+      <div style="max-width: 700px; margin: 0 auto; text-align: center">
+        <p>
+          Email:
+          <a
+            href="mailto:meghanareddy3336@gmail.com"
+            style="color: var(--primary)"
+            >meghanareddy3336@gmail.com</a
+          >
+        </p>
+        <p>Phone: +91 8328353818</p>
+        <div style="margin-top: 2rem">
+          <a
+            href="https://github.com/Vankalameghana"
+            target="_blank"
+            style="font-size: 2.5rem; margin: 0 15px; color: #94a3b8"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/meghzreddy/"
+            target="_blank"
+            style="font-size: 2.5rem; margin: 0 15px; color: #94a3b8"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Meghana Reddy • AI • Machine Learning • Cloud Computing</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 1000, once: true });
+
+      // Smooth scrolling
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          if (this.getAttribute("href") !== "#") {
+            e.preventDefault();
+            document
+              .querySelector(this.getAttribute("href"))
+              .scrollIntoView({ behavior: "smooth" });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
